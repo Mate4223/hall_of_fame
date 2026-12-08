@@ -6,3 +6,5 @@ eredmenyek: feature, bool
 datum alapjan az 5 legfrisebb cikk jelenjen meg a carouselbe: cím, rovid leiras
 
 gdpr: teljesiteni a gdpr-t, es ez alapjan implementalni konnyen
+cookie
+adatvedelmi tajekoztato
