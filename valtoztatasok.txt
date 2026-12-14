@@ -11,3 +11,4 @@ adatvedelmi tajekoztato
 
 Januar 2. este,
 frontend
+legalabb 3 forma
