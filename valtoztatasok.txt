@@ -12,3 +12,11 @@ adatvedelmi tajekoztato
 Januar 2. este,
 frontend
 legalabb 3 forma (sm, md, lg)
+
+adatbazis:
+1 db json fajl
+php (minimalisan: db.json allomany olvasasa), frontend javascript
+
+public html:
+nem kell mysql szerver, node js
+	kulon mappa: htaccess
