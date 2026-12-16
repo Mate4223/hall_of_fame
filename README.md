@@ -126,6 +126,20 @@ Ha nincs a dokumentumgyökéren kívül FTP-hozzáférés, a private mappa a pub
 ## Adatmodell
 Az eredeti tíz tábla ugyanazon nevű JSON-tömbként maradt meg (`beallitasok`, `cikk`, `diakok`, `eredmenyek`, `tanarok`, `tanar_felkeszit_eredmeny`, `tanev`, `user`, `user_kezeli_eredmeny`, `versenyek`). Az azonosítók és kapcsolatok változatlan elv szerint működnek. A jelszó mező hash. Az eredmény osztálya és dátuma az adott eredményhez tartozik, `feature` alapértéke false. A cikkhez rövid leírás, ISO dátum-idő és képtömb került; a tanév szöveges. A beállítások kiegészültek intézményi kapcsolati mezőkkel. Az eredményhez kötelező egy cikk az eredeti SQL idegen kulcsa szerint. Több eredmény kapcsolódhat ugyanahhoz a cikkhez, a carousel duplikációmentes. Egy verseny több szinten is megjelenhet az eredeti négy boolean mező szerint. A kategória ezért versenyszintként jelenik meg (az eredeti séma nem tartalmaz külön szakterületi kategóriát).
 
+## Próbaadatok
+A `private/db.json` kizárólag fiktív próbaadatokat tartalmaz, amelyekkel a teljes felület kipróbálható. Valós diák vagy tanár adata nem szerepel benne, és adminjelszó sincs beállítva (lásd a 4. lépést).
+
+| Tábla | Rekordok | Mit lehet vele kipróbálni? |
+| --- | --- | --- |
+| `diakok` | 10 | név szerinti keresés, monogramos kép helyettesítés |
+| `tanarok` | 4 | tanári kártyák, több felkészítő egy eredménynél |
+| `tanev` | 3 | tanév szerinti szűrés (2024/25, 2025/26, 2026/27) |
+| `versenyek` | 6 | verseny szerinti szűrés, mind a négy versenyszint |
+| `cikk` | 7 | cikkdialógus; mindegyik kiemelt, a carousel ebből az 5 legfrissebbet mutatja |
+| `eredmenyek` | 18 | lapozás (8 kártya oldalanként, összesen 3 oldal) |
+
+Példa: a `Teszt` keresésre a Teszt vezetéknevű diákok és a Teszt Mentor által felkészített diákok eredményei is megjelennek. Éles használat előtt a próbaadatokat törölni kell.
+
 ## Funkciók és fájlok
 - `public_html/index.php`: nyilvános oldalszerkezet; `app.js`: fetch, keresés, tanév/verseny szűrés, lapozás, profilok, cikkdialogus, legfeljebb 5 kiemelt cikk (dátum szerint csökkenően). A tanári kártyák a szűrt eredményekből állnak elő. Diákkártya eredményenként jelenik meg.
 - `public_html/admin.php`: munkamenetes bejelentkezés, statisztikák, eredmény/diák/tanár/cikk CRUD, intézményi beállítások, jelszócsere. A cikkekhez egy képet lehet mentésenként hozzáadni. A wireframe felugró adatfelviteli ablakai helyett egyszerű lenyitható űrlapok vannak. A térkép helyett a cím és elérhetőség jelenik meg, külső beágyazás nélkül.

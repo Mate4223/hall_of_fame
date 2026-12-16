@@ -1,12 +1,594 @@
 {
-  "beallitasok": [{"id":1,"fejlec_szoveg":"Hall of Fame","logo_url":"","iskola_neve":"Minta Technikum","helyszin":"","email":"","telefon":"","kapcsolattarto":""}],
-  "diakok": [{"diak_id":1,"diak_vezeteknev":"Minta","diak_keresztnev":"Anna","foto_url":""},{"diak_id":2,"diak_vezeteknev":"Példa","diak_keresztnev":"Bence","foto_url":""}],
-  "tanarok": [{"tanar_id":1,"tanar_vezeteknev":"Minta","tanar_keresztnev":"Oktató","profilkep":""}],
-  "tanev": [{"tanev_id":1,"megnevezes":"2026/27"}],
-  "versenyek": [{"verseny_id":1,"verseny_neve":"Minta programozási verseny","lokalis":false,"regionalis":false,"orszagos":true,"nemzetkozi":false}],
-  "cikk": [{"cikk_id":1,"user_id":1,"cim":"Példa a versenysikerek bemutatására","rovid_leiras":"Fiktív mintaadatok a felület kipróbálásához.","cikk_tartalom":"Ez nem valós versenyeredmény. A mintarekordokat éles használat előtt törölni kell.","letrehozas_ideje":"2026-12-01T10:00","versenyfotok":[]}],
-  "eredmenyek": [{"eredmeny_id":1,"diak_id":1,"verseny_id":1,"tanev_id":1,"cikk_id":1,"konkret_eredmeny":"1. helyezés (minta)","osztaly":"11. évfolyam","datum":"2026-12-01","feature":true},{"eredmeny_id":2,"diak_id":2,"verseny_id":1,"tanev_id":1,"cikk_id":1,"konkret_eredmeny":"3. helyezés (minta)","osztaly":"11. évfolyam","datum":"2026-12-01","feature":false}],
-  "tanar_felkeszit_eredmeny": [{"tanar_id":1,"eredmeny_id":1},{"tanar_id":1,"eredmeny_id":2}],
-  "user": [{"user_id":1,"felhasznalonev":"admin","jelszo":""}],
-  "user_kezeli_eredmeny": [{"user_id":1,"eredmeny_id":1},{"user_id":1,"eredmeny_id":2}]
+    "beallitasok": [
+        {
+            "id": 1,
+            "fejlec_szoveg": "Hall of Fame",
+            "logo_url": "",
+            "iskola_neve": "Minta Technikum",
+            "helyszin": "1234 Mintaváros, Példa utca 1.",
+            "email": "info@example.com",
+            "telefon": "+36 00 000 0000",
+            "kapcsolattarto": "Minta Kapcsolattartó"
+        }
+    ],
+    "diakok": [
+        {
+            "diak_id": 1,
+            "diak_vezeteknev": "Minta",
+            "diak_keresztnev": "Anna",
+            "foto_url": ""
+        },
+        {
+            "diak_id": 2,
+            "diak_vezeteknev": "Példa",
+            "diak_keresztnev": "Bence",
+            "foto_url": ""
+        },
+        {
+            "diak_id": 3,
+            "diak_vezeteknev": "Teszt",
+            "diak_keresztnev": "Csilla",
+            "foto_url": ""
+        },
+        {
+            "diak_id": 4,
+            "diak_vezeteknev": "Próba",
+            "diak_keresztnev": "Dániel",
+            "foto_url": ""
+        },
+        {
+            "diak_id": 5,
+            "diak_vezeteknev": "Mintás",
+            "diak_keresztnev": "Eszter",
+            "foto_url": ""
+        },
+        {
+            "diak_id": 6,
+            "diak_vezeteknev": "Példás",
+            "diak_keresztnev": "Ferenc",
+            "foto_url": ""
+        },
+        {
+            "diak_id": 7,
+            "diak_vezeteknev": "Teszt",
+            "diak_keresztnev": "Gréta",
+            "foto_url": ""
+        },
+        {
+            "diak_id": 8,
+            "diak_vezeteknev": "Próba",
+            "diak_keresztnev": "Hunor",
+            "foto_url": ""
+        },
+        {
+            "diak_id": 9,
+            "diak_vezeteknev": "Minta",
+            "diak_keresztnev": "Ildikó",
+            "foto_url": ""
+        },
+        {
+            "diak_id": 10,
+            "diak_vezeteknev": "Példa",
+            "diak_keresztnev": "János",
+            "foto_url": ""
+        }
+    ],
+    "tanarok": [
+        {
+            "tanar_id": 1,
+            "tanar_vezeteknev": "Minta",
+            "tanar_keresztnev": "Oktató",
+            "profilkep": ""
+        },
+        {
+            "tanar_id": 2,
+            "tanar_vezeteknev": "Példa",
+            "tanar_keresztnev": "Tanárnő",
+            "profilkep": ""
+        },
+        {
+            "tanar_id": 3,
+            "tanar_vezeteknev": "Teszt",
+            "tanar_keresztnev": "Mentor",
+            "profilkep": ""
+        },
+        {
+            "tanar_id": 4,
+            "tanar_vezeteknev": "Próba",
+            "tanar_keresztnev": "Edző",
+            "profilkep": ""
+        }
+    ],
+    "tanev": [
+        {
+            "tanev_id": 1,
+            "megnevezes": "2026/27"
+        },
+        {
+            "tanev_id": 2,
+            "megnevezes": "2025/26"
+        },
+        {
+            "tanev_id": 3,
+            "megnevezes": "2024/25"
+        }
+    ],
+    "versenyek": [
+        {
+            "verseny_id": 1,
+            "verseny_neve": "Minta programozási verseny",
+            "lokalis": false,
+            "regionalis": false,
+            "orszagos": true,
+            "nemzetkozi": false
+        },
+        {
+            "verseny_id": 2,
+            "verseny_neve": "Minta matematikaverseny",
+            "lokalis": false,
+            "regionalis": true,
+            "orszagos": false,
+            "nemzetkozi": false
+        },
+        {
+            "verseny_id": 3,
+            "verseny_neve": "Minta angol nyelvi verseny",
+            "lokalis": false,
+            "regionalis": false,
+            "orszagos": true,
+            "nemzetkozi": false
+        },
+        {
+            "verseny_id": 4,
+            "verseny_neve": "Minta robotikai kupa",
+            "lokalis": false,
+            "regionalis": false,
+            "orszagos": false,
+            "nemzetkozi": true
+        },
+        {
+            "verseny_id": 5,
+            "verseny_neve": "Minta iskolai futóverseny",
+            "lokalis": true,
+            "regionalis": false,
+            "orszagos": false,
+            "nemzetkozi": false
+        },
+        {
+            "verseny_id": 6,
+            "verseny_neve": "Minta hálózati verseny",
+            "lokalis": false,
+            "regionalis": true,
+            "orszagos": true,
+            "nemzetkozi": false
+        }
+    ],
+    "cikk": [
+        {
+            "cikk_id": 1,
+            "user_id": 1,
+            "cim": "Példa a versenysikerek bemutatására",
+            "rovid_leiras": "Fiktív mintaadatok a felület kipróbálásához.",
+            "cikk_tartalom": "Ez nem valós versenyeredmény. A mintarekordokat éles használat előtt törölni kell.",
+            "letrehozas_ideje": "2026-12-01T10:00",
+            "versenyfotok": []
+        },
+        {
+            "cikk_id": 2,
+            "user_id": 1,
+            "cim": "Dobogós helyek a minta matematikaversenyen",
+            "rovid_leiras": "Két diákunk is dobogóra állhatott a regionális fordulóban.",
+            "cikk_tartalom": "A regionális fordulóban diákjaink algebrai és geometriai feladatokat oldottak meg. Ez fiktív próbacikk, nem valós versenyeredmény.",
+            "letrehozas_ideje": "2026-11-20T14:30",
+            "versenyfotok": []
+        },
+        {
+            "cikk_id": 3,
+            "user_id": 1,
+            "cim": "Országos siker angol nyelvből",
+            "rovid_leiras": "Szóbeli és írásbeli feladatokban is bizonyítottak diákjaink.",
+            "cikk_tartalom": "A verseny írásbeli és szóbeli részből állt, a döntőt egy napon rendezték meg. Ez fiktív próbacikk, nem valós versenyeredmény.",
+            "letrehozas_ideje": "2026-10-15T09:00",
+            "versenyfotok": []
+        },
+        {
+            "cikk_id": 4,
+            "user_id": 1,
+            "cim": "Robotjaink a nemzetközi mezőnyben",
+            "rovid_leiras": "Csapatunk saját építésű robottal indult a kupán.",
+            "cikk_tartalom": "A csapat több hónapon át építette és programozta a robotot, amely akadálypályán versenyzett. Ez fiktív próbacikk, nem valós versenyeredmény.",
+            "letrehozas_ideje": "2026-05-22T16:45",
+            "versenyfotok": []
+        },
+        {
+            "cikk_id": 5,
+            "user_id": 1,
+            "cim": "Őszi futóverseny az iskolában",
+            "rovid_leiras": "Helyi futóverseny három évfolyam részvételével.",
+            "cikk_tartalom": "A résztvevők az iskola körüli pályán mérték össze gyorsaságukat és állóképességüket. Ez fiktív próbacikk, nem valós versenyeredmény.",
+            "letrehozas_ideje": "2025-10-10T12:00",
+            "versenyfotok": []
+        },
+        {
+            "cikk_id": 6,
+            "user_id": 1,
+            "cim": "Hálózati ismeretek: a regionális fordulótól az országos döntőig",
+            "rovid_leiras": "Diákjaink mindkét fordulóban eredményesen szerepeltek.",
+            "cikk_tartalom": "A versenyzők hálózatot terveztek, eszközöket konfiguráltak és hibát kerestek. Ez fiktív próbacikk, nem valós versenyeredmény.",
+            "letrehozas_ideje": "2026-03-18T10:15",
+            "versenyfotok": []
+        },
+        {
+            "cikk_id": 7,
+            "user_id": 1,
+            "cim": "Visszatekintés a 2024/25-ös tanév versenyeire",
+            "rovid_leiras": "Összefoglaló a korábbi tanév eredményeiről.",
+            "cikk_tartalom": "Az összeállítás a 2024/25-ös tanév programozási, matematikai és angol nyelvi eredményeit gyűjti össze. Ez fiktív próbacikk, nem valós versenyeredmény.",
+            "letrehozas_ideje": "2025-06-13T08:30",
+            "versenyfotok": []
+        }
+    ],
+    "eredmenyek": [
+        {
+            "eredmeny_id": 1,
+            "diak_id": 1,
+            "verseny_id": 1,
+            "tanev_id": 1,
+            "cikk_id": 1,
+            "konkret_eredmeny": "1. helyezés (minta)",
+            "osztaly": "11. évfolyam",
+            "datum": "2026-12-01",
+            "feature": true
+        },
+        {
+            "eredmeny_id": 2,
+            "diak_id": 2,
+            "verseny_id": 1,
+            "tanev_id": 1,
+            "cikk_id": 1,
+            "konkret_eredmeny": "3. helyezés (minta)",
+            "osztaly": "11. évfolyam",
+            "datum": "2026-12-01",
+            "feature": false
+        },
+        {
+            "eredmeny_id": 3,
+            "diak_id": 3,
+            "verseny_id": 2,
+            "tanev_id": 1,
+            "cikk_id": 2,
+            "konkret_eredmeny": "1. helyezés (minta)",
+            "osztaly": "10. évfolyam",
+            "datum": "2026-11-18",
+            "feature": true
+        },
+        {
+            "eredmeny_id": 4,
+            "diak_id": 4,
+            "verseny_id": 2,
+            "tanev_id": 1,
+            "cikk_id": 2,
+            "konkret_eredmeny": "3. helyezés (minta)",
+            "osztaly": "12. évfolyam",
+            "datum": "2026-11-18",
+            "feature": false
+        },
+        {
+            "eredmeny_id": 5,
+            "diak_id": 5,
+            "verseny_id": 3,
+            "tanev_id": 1,
+            "cikk_id": 3,
+            "konkret_eredmeny": "2. helyezés (minta)",
+            "osztaly": "11. évfolyam",
+            "datum": "2026-10-13",
+            "feature": true
+        },
+        {
+            "eredmeny_id": 6,
+            "diak_id": 6,
+            "verseny_id": 3,
+            "tanev_id": 1,
+            "cikk_id": 3,
+            "konkret_eredmeny": "Különdíj (minta)",
+            "osztaly": "9. évfolyam",
+            "datum": "2026-10-13",
+            "feature": false
+        },
+        {
+            "eredmeny_id": 7,
+            "diak_id": 7,
+            "verseny_id": 4,
+            "tanev_id": 2,
+            "cikk_id": 4,
+            "konkret_eredmeny": "2. helyezés (csapat) (minta)",
+            "osztaly": "10. évfolyam",
+            "datum": "2026-05-20",
+            "feature": true
+        },
+        {
+            "eredmeny_id": 8,
+            "diak_id": 8,
+            "verseny_id": 4,
+            "tanev_id": 2,
+            "cikk_id": 4,
+            "konkret_eredmeny": "2. helyezés (csapat) (minta)",
+            "osztaly": "11. évfolyam",
+            "datum": "2026-05-20",
+            "feature": false
+        },
+        {
+            "eredmeny_id": 9,
+            "diak_id": 9,
+            "verseny_id": 5,
+            "tanev_id": 2,
+            "cikk_id": 5,
+            "konkret_eredmeny": "1. helyezés (minta)",
+            "osztaly": "9. évfolyam",
+            "datum": "2025-10-08",
+            "feature": true
+        },
+        {
+            "eredmeny_id": 10,
+            "diak_id": 10,
+            "verseny_id": 5,
+            "tanev_id": 2,
+            "cikk_id": 5,
+            "konkret_eredmeny": "2. helyezés (minta)",
+            "osztaly": "10. évfolyam",
+            "datum": "2025-10-08",
+            "feature": false
+        },
+        {
+            "eredmeny_id": 11,
+            "diak_id": 3,
+            "verseny_id": 5,
+            "tanev_id": 2,
+            "cikk_id": 5,
+            "konkret_eredmeny": "3. helyezés (minta)",
+            "osztaly": "9. évfolyam",
+            "datum": "2025-10-08",
+            "feature": false
+        },
+        {
+            "eredmeny_id": 12,
+            "diak_id": 1,
+            "verseny_id": 6,
+            "tanev_id": 2,
+            "cikk_id": 6,
+            "konkret_eredmeny": "1. helyezés (minta)",
+            "osztaly": "10. évfolyam",
+            "datum": "2026-03-16",
+            "feature": true
+        },
+        {
+            "eredmeny_id": 13,
+            "diak_id": 2,
+            "verseny_id": 6,
+            "tanev_id": 2,
+            "cikk_id": 6,
+            "konkret_eredmeny": "4. helyezés (minta)",
+            "osztaly": "10. évfolyam",
+            "datum": "2026-03-16",
+            "feature": false
+        },
+        {
+            "eredmeny_id": 14,
+            "diak_id": 4,
+            "verseny_id": 1,
+            "tanev_id": 3,
+            "cikk_id": 7,
+            "konkret_eredmeny": "2. helyezés (minta)",
+            "osztaly": "10. évfolyam",
+            "datum": "2025-04-09",
+            "feature": true
+        },
+        {
+            "eredmeny_id": 15,
+            "diak_id": 8,
+            "verseny_id": 1,
+            "tanev_id": 3,
+            "cikk_id": 7,
+            "konkret_eredmeny": "5. helyezés (minta)",
+            "osztaly": "10. évfolyam",
+            "datum": "2025-04-09",
+            "feature": false
+        },
+        {
+            "eredmeny_id": 16,
+            "diak_id": 6,
+            "verseny_id": 2,
+            "tanev_id": 3,
+            "cikk_id": 7,
+            "konkret_eredmeny": "Döntős (minta)",
+            "osztaly": "9. évfolyam",
+            "datum": "2025-03-12",
+            "feature": false
+        },
+        {
+            "eredmeny_id": 17,
+            "diak_id": 7,
+            "verseny_id": 3,
+            "tanev_id": 3,
+            "cikk_id": 7,
+            "konkret_eredmeny": "3. helyezés (minta)",
+            "osztaly": "9. évfolyam",
+            "datum": "2025-02-19",
+            "feature": false
+        },
+        {
+            "eredmeny_id": 18,
+            "diak_id": 10,
+            "verseny_id": 3,
+            "tanev_id": 3,
+            "cikk_id": 7,
+            "konkret_eredmeny": "Különdíj (minta)",
+            "osztaly": "9. évfolyam",
+            "datum": "2025-02-19",
+            "feature": false
+        }
+    ],
+    "tanar_felkeszit_eredmeny": [
+        {
+            "tanar_id": 1,
+            "eredmeny_id": 1
+        },
+        {
+            "tanar_id": 1,
+            "eredmeny_id": 2
+        },
+        {
+            "tanar_id": 2,
+            "eredmeny_id": 3
+        },
+        {
+            "tanar_id": 2,
+            "eredmeny_id": 4
+        },
+        {
+            "tanar_id": 3,
+            "eredmeny_id": 5
+        },
+        {
+            "tanar_id": 3,
+            "eredmeny_id": 6
+        },
+        {
+            "tanar_id": 1,
+            "eredmeny_id": 7
+        },
+        {
+            "tanar_id": 3,
+            "eredmeny_id": 7
+        },
+        {
+            "tanar_id": 1,
+            "eredmeny_id": 8
+        },
+        {
+            "tanar_id": 3,
+            "eredmeny_id": 8
+        },
+        {
+            "tanar_id": 4,
+            "eredmeny_id": 9
+        },
+        {
+            "tanar_id": 4,
+            "eredmeny_id": 10
+        },
+        {
+            "tanar_id": 4,
+            "eredmeny_id": 11
+        },
+        {
+            "tanar_id": 1,
+            "eredmeny_id": 12
+        },
+        {
+            "tanar_id": 1,
+            "eredmeny_id": 13
+        },
+        {
+            "tanar_id": 1,
+            "eredmeny_id": 14
+        },
+        {
+            "tanar_id": 1,
+            "eredmeny_id": 15
+        },
+        {
+            "tanar_id": 2,
+            "eredmeny_id": 15
+        },
+        {
+            "tanar_id": 2,
+            "eredmeny_id": 16
+        },
+        {
+            "tanar_id": 3,
+            "eredmeny_id": 17
+        }
+    ],
+    "user": [
+        {
+            "user_id": 1,
+            "felhasznalonev": "admin",
+            "jelszo": ""
+        }
+    ],
+    "user_kezeli_eredmeny": [
+        {
+            "user_id": 1,
+            "eredmeny_id": 1
+        },
+        {
+            "user_id": 1,
+            "eredmeny_id": 2
+        },
+        {
+            "user_id": 1,
+            "eredmeny_id": 3
+        },
+        {
+            "user_id": 1,
+            "eredmeny_id": 4
+        },
+        {
+            "user_id": 1,
+            "eredmeny_id": 5
+        },
+        {
+            "user_id": 1,
+            "eredmeny_id": 6
+        },
+        {
+            "user_id": 1,
+            "eredmeny_id": 7
+        },
+        {
+            "user_id": 1,
+            "eredmeny_id": 8
+        },
+        {
+            "user_id": 1,
+            "eredmeny_id": 9
+        },
+        {
+            "user_id": 1,
+            "eredmeny_id": 10
+        },
+        {
+            "user_id": 1,
+            "eredmeny_id": 11
+        },
+        {
+            "user_id": 1,
+            "eredmeny_id": 12
+        },
+        {
+            "user_id": 1,
+            "eredmeny_id": 13
+        },
+        {
+            "user_id": 1,
+            "eredmeny_id": 14
+        },
+        {
+            "user_id": 1,
+            "eredmeny_id": 15
+        },
+        {
+            "user_id": 1,
+            "eredmeny_id": 16
+        },
+        {
+            "user_id": 1,
+            "eredmeny_id": 17
+        },
+        {
+            "user_id": 1,
+            "eredmeny_id": 18
+        }
+    ]
 }
