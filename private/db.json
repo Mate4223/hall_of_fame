@@ -16,61 +16,61 @@
             "diak_id": 1,
             "diak_vezeteknev": "Minta",
             "diak_keresztnev": "Anna",
-            "foto_url": ""
+            "foto_url": "media/minta-no.png"
         },
         {
             "diak_id": 2,
             "diak_vezeteknev": "Példa",
             "diak_keresztnev": "Bence",
-            "foto_url": ""
+            "foto_url": "media/minta-ferfi.png"
         },
         {
             "diak_id": 3,
             "diak_vezeteknev": "Teszt",
             "diak_keresztnev": "Csilla",
-            "foto_url": ""
+            "foto_url": "media/minta-no.png"
         },
         {
             "diak_id": 4,
             "diak_vezeteknev": "Próba",
             "diak_keresztnev": "Dániel",
-            "foto_url": ""
+            "foto_url": "media/minta-ferfi.png"
         },
         {
             "diak_id": 5,
             "diak_vezeteknev": "Mintás",
             "diak_keresztnev": "Eszter",
-            "foto_url": ""
+            "foto_url": "media/minta-no.png"
         },
         {
             "diak_id": 6,
             "diak_vezeteknev": "Példás",
             "diak_keresztnev": "Ferenc",
-            "foto_url": ""
+            "foto_url": "media/minta-ferfi.png"
         },
         {
             "diak_id": 7,
             "diak_vezeteknev": "Teszt",
             "diak_keresztnev": "Gréta",
-            "foto_url": ""
+            "foto_url": "media/minta-no.png"
         },
         {
             "diak_id": 8,
             "diak_vezeteknev": "Próba",
             "diak_keresztnev": "Hunor",
-            "foto_url": ""
+            "foto_url": "media/minta-ferfi.png"
         },
         {
             "diak_id": 9,
             "diak_vezeteknev": "Minta",
             "diak_keresztnev": "Ildikó",
-            "foto_url": ""
+            "foto_url": "media/minta-no.png"
         },
         {
             "diak_id": 10,
             "diak_vezeteknev": "Példa",
             "diak_keresztnev": "János",
-            "foto_url": ""
+            "foto_url": "media/minta-ferfi.png"
         }
     ],
     "tanarok": [
@@ -78,25 +78,25 @@
             "tanar_id": 1,
             "tanar_vezeteknev": "Minta",
             "tanar_keresztnev": "Oktató",
-            "profilkep": ""
+            "profilkep": "media/minta-ferfi.png"
         },
         {
             "tanar_id": 2,
             "tanar_vezeteknev": "Példa",
             "tanar_keresztnev": "Tanárnő",
-            "profilkep": ""
+            "profilkep": "media/minta-no.png"
         },
         {
             "tanar_id": 3,
             "tanar_vezeteknev": "Teszt",
             "tanar_keresztnev": "Mentor",
-            "profilkep": ""
+            "profilkep": "media/minta-ferfi.png"
         },
         {
             "tanar_id": 4,
             "tanar_vezeteknev": "Próba",
             "tanar_keresztnev": "Edző",
-            "profilkep": ""
+            "profilkep": "media/minta-ferfi.png"
         }
     ],
     "tanev": [

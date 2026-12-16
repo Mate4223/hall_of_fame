@@ -131,14 +131,16 @@ A `private/db.json` kizárólag fiktív próbaadatokat tartalmaz, amelyekkel a t
 
 | Tábla | Rekordok | Mit lehet vele kipróbálni? |
 | --- | --- | --- |
-| `diakok` | 10 | név szerinti keresés, monogramos kép helyettesítés |
+| `diakok` | 10 | név szerinti keresés, profilképes kártyák |
 | `tanarok` | 4 | tanári kártyák, több felkészítő egy eredménynél |
 | `tanev` | 3 | tanév szerinti szűrés (2024/25, 2025/26, 2026/27) |
 | `versenyek` | 6 | verseny szerinti szűrés, mind a négy versenyszint |
 | `cikk` | 7 | cikkdialógus; mindegyik kiemelt, a carousel ebből az 5 legfrissebbet mutatja |
 | `eredmenyek` | 18 | lapozás (8 kártya oldalanként, összesen 3 oldal) |
 
-Példa: a `Teszt` keresésre a Teszt vezetéknevű diákok és a Teszt Mentor által felkészített diákok eredményei is megjelennek. Éles használat előtt a próbaadatokat törölni kell.
+A diákok és tanárok profilképe két általános sziluett: `public_html/media/minta-ferfi.png` és `minta-no.png`. Ha egy személynél üres a képmező, a kártyán a monogramja jelenik meg.
+
+Példa: a `Teszt` keresésre a Teszt vezetéknevű diákok és a Teszt Mentor által felkészített diákok eredményei is megjelennek. Éles használat előtt a próbaadatokat és a két mintaképet törölni kell.
 
 ## Funkciók és fájlok
 - `public_html/index.php`: nyilvános oldalszerkezet; `app.js`: fetch, keresés, tanév/verseny szűrés, lapozás, profilok, cikkdialogus, legfeljebb 5 kiemelt cikk (dátum szerint csökkenően). A tanári kártyák a szűrt eredményekből állnak elő. Diákkártya eredményenként jelenik meg.
