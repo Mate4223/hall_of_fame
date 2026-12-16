@@ -1,0 +1,12 @@
+{
+  "beallitasok": [{"id":1,"fejlec_szoveg":"Hall of Fame","logo_url":"","iskola_neve":"Minta Technikum","helyszin":"","email":"","telefon":"","kapcsolattarto":""}],
+  "diakok": [{"diak_id":1,"diak_vezeteknev":"Minta","diak_keresztnev":"Anna","foto_url":""},{"diak_id":2,"diak_vezeteknev":"Példa","diak_keresztnev":"Bence","foto_url":""}],
+  "tanarok": [{"tanar_id":1,"tanar_vezeteknev":"Minta","tanar_keresztnev":"Oktató","profilkep":""}],
+  "tanev": [{"tanev_id":1,"megnevezes":"2026/27"}],
+  "versenyek": [{"verseny_id":1,"verseny_neve":"Minta programozási verseny","lokalis":false,"regionalis":false,"orszagos":true,"nemzetkozi":false}],
+  "cikk": [{"cikk_id":1,"user_id":1,"cim":"Példa a versenysikerek bemutatására","rovid_leiras":"Fiktív mintaadatok a felület kipróbálásához.","cikk_tartalom":"Ez nem valós versenyeredmény. A mintarekordokat éles használat előtt törölni kell.","letrehozas_ideje":"2026-12-01T10:00","versenyfotok":[]}],
+  "eredmenyek": [{"eredmeny_id":1,"diak_id":1,"verseny_id":1,"tanev_id":1,"cikk_id":1,"konkret_eredmeny":"1. helyezés (minta)","osztaly":"11. évfolyam","datum":"2026-12-01","feature":true},{"eredmeny_id":2,"diak_id":2,"verseny_id":1,"tanev_id":1,"cikk_id":1,"konkret_eredmeny":"3. helyezés (minta)","osztaly":"11. évfolyam","datum":"2026-12-01","feature":false}],
+  "tanar_felkeszit_eredmeny": [{"tanar_id":1,"eredmeny_id":1},{"tanar_id":1,"eredmeny_id":2}],
+  "user": [{"user_id":1,"felhasznalonev":"admin","jelszo":""}],
+  "user_kezeli_eredmeny": [{"user_id":1,"eredmeny_id":1},{"user_id":1,"eredmeny_id":2}]
+}

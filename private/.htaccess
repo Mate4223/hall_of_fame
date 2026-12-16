@@ -1,0 +1,2 @@
+# Apache 2.4: akkor is védje a mappát, ha a tárhely dokumentumgyökerén belül van.
+Require all denied
