@@ -19,3 +19,12 @@ php (minimalisan: db.json allomany olvasasa), frontend javascript, azert mert ig
 
 public html:
 nem kell mysql szerver, node js
+
+1. lepes:
+	dokumentacio, projekt aktualis allapotanak aktualizalasa, mindig modositani
+2. lepes:
+	teszteles
+3. lepes
+	iterativ fejlesztes
+	probatartalom
+	ahany valtoztatas, annyi verziokezeles
